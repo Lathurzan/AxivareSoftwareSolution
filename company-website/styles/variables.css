@@ -1,0 +1,5 @@
+:root {
+  --color-brand-primary: #0c8ef2;
+  --color-brand-glow: rgba(12, 142, 242, 0.15);
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
